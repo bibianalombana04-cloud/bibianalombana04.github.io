@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bibiana Lombana Zaldua · CV</title>
+<meta name="description" content="CV de Bibiana Lombana Zaldua: Publicidad, marketing digital y marketing deportivo. Madrid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F3EEE4;
+    --ink: #121417;
+    --muted: #4A4D55;
+    --blue: #1E3BD9;
+    --orange: #FF5A1F;
+    --rule: rgba(18, 20, 23, 0.14);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html {
+    background: var(--bg);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    font-size: 15px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Idioma: se muestra solo el bloque del idioma activo */
+  html[data-lang="es"] .en,
+  html[data-lang="en"] .es { display: none !important; }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1.5px solid transparent;
+    transition: border-color 0.15s ease;
+  }
+  a:hover, a:focus-visible { border-bottom-color: var(--orange); outline: none; }
+
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 64px 48px 110px;
+  }
+
+  /* Encabezado */
+  .name {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    font-size: clamp(46px, 9vw, 84px);
+    line-height: 0.9;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    color: var(--blue);
+  }
+  .tagline {
+    font-size: 18px;
+    margin-top: 16px;
+  }
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 22px;
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid var(--rule);
+    font-size: 14.5px;
+    list-style: none;
+  }
+  .contact li { padding: 0; margin: 0; }
+  .contact li::before { display: none; }
+  .contact .label {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-right: 6px;
+  }
+
+  /* Rejilla principal */
+  .grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+    gap: 48px;
+    margin-top: 44px;
+  }
+
+  section { margin-bottom: 30px; }
+
+  h2 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    border-top: 3px solid var(--orange);
+    padding-top: 10px;
+    margin-bottom: 14px;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  h2 + * { break-before: avoid; page-break-before: avoid; }
+
+  .entry { margin-bottom: 18px; }
+  .entry h3 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.3;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 2px;
+  }
+  .note {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  ul { list-style: none; }
+  .bullets li, .projects li {
+    position: relative;
+    padding-left: 16px;
+    margin-top: 6px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .bullets li::before, .projects li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 7px;
+    height: 7px;
+    background: var(--orange);
+  }
+  .projects strong { font-weight: 700; }
+
+  .handle { color: var(--blue); font-weight: 500; }
+
+  /* Columna lateral */
+  .kv { margin-bottom: 12px; break-inside: avoid; page-break-inside: avoid; }
+  .kv dt {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--blue);
+  }
+  .kv dd { margin-top: 2px; }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .tags span {
+    font-size: 13px;
+    line-height: 1.2;
+    padding: 5px 9px;
+    border: 1px solid var(--ink);
+    border-radius: 999px;
+  }
+
+  /* Proyectos */
+  .portfolio { margin-top: 6px; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .card {
+    border: 1.5px solid var(--ink);
+    border-radius: 14px;
+    padding: 14px 16px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .card .num {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 1;
+    color: var(--orange);
+  }
+  .card h3 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    font-size: 17px;
+    line-height: 1.15;
+    color: var(--blue);
+    margin-top: 4px;
+  }
+  .card .tag {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .card p { font-size: 14px; }
+  .card a.pdf {
+    white-space: nowrap;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--blue);
+    border-bottom-color: var(--orange);
+  }
+  .card a.pdf::after { content: " \2192"; }
+
+  .print-only { display: none !important; }
+
+  /* Controles flotantes */
+  .lang-switch {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    display: flex;
+    border: 1.5px solid var(--ink);
+    border-radius: 999px;
+    overflow: hidden;
+    background: var(--bg);
+    z-index: 10;
+  }
+  .lang-switch button {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    padding: 7px 14px;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .lang-switch button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+  .print-btn {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--bg);
+    background: var(--blue);
+    border: 0;
+    border-radius: 999px;
+    padding: 14px 22px;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(30, 59, 217, 0.28);
+    transition: background 0.15s ease, transform 0.15s ease;
+    z-index: 10;
+  }
+  .print-btn:hover { background: var(--orange); transform: translateY(-2px); }
+  .print-btn:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+
+  /* Pantallas pequeñas */
+  @media screen and (max-width: 900px) {
+    .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media screen and (max-width: 760px) {
+    .page { padding: 72px 22px 110px; }
+    .grid { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 34px; }
+    .tagline { font-size: 16px; }
+    .contact { flex-direction: column; gap: 6px; }
+    .cards { grid-template-columns: minmax(0, 1fr); }
+  }
+
+  /* Impresión / PDF */
+  /* Margen 0 en la hoja para que el fondo llegue al borde;
+     los márgenes reales los pone .page y se repiten en cada página (box-decoration-break) */
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  @media print {
+    html, body { background: var(--bg) !important; }
+    body { font-size: 9.6pt; line-height: 1.4; }
+    .page {
+      max-width: none;
+      margin: 0;
+      padding: 13mm 14mm;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+    .lang-switch, .print-btn { display: none !important; }
+    .print-only { display: list-item !important; }
+    a { border-bottom: 0; }
+
+    .name { font-size: 30pt; }
+    .kv { margin-bottom: 2.4mm; }
+    .tagline { font-size: 11pt; margin-top: 3mm; }
+    .contact { font-size: 8.8pt; margin-top: 3mm; padding-top: 2.5mm; gap: 1mm 5mm; }
+    .contact .label { font-size: 6.8pt; }
+
+    .grid { gap: 9mm; margin-top: 5mm; }
+    section { margin-bottom: 3.6mm; }
+    h2 { font-size: 9.6pt; padding-top: 2mm; margin-bottom: 2.8mm; border-top-width: 2.2pt; }
+    .entry { margin-bottom: 3.5mm; }
+    .entry h3 { font-size: 10pt; }
+    .meta, .note { font-size: 8.8pt; }
+    .bullets li, .projects li { margin-top: 1.2mm; padding-left: 3.6mm; }
+    .bullets li::before, .projects li::before { width: 1.6mm; height: 1.6mm; }
+    .kv dt { font-size: 7.6pt; }
+    .tags span { font-size: 8.2pt; padding: 0.9mm 2mm; }
+    .cards { gap: 3mm; }
+    .card { padding: 2.2mm 3mm 2.4mm; border-radius: 3mm; border-width: 1pt; gap: 0.4mm; }
+    .card .num { font-size: 10.5pt; }
+    .card h3 { font-size: 10pt; margin-top: 0.6mm; }
+    .card .tag { font-size: 6.8pt; }
+    .card p { font-size: 8.8pt; }
+    .card a.pdf { font-size: 7.8pt; border-bottom: 0.8pt solid var(--orange); }
+  }
+</style>
+</head>
+<body>
+
+<div class="lang-switch" role="group" aria-label="Idioma / Language">
+  <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+  <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+</div>
+
+<main class="page">
+
+  <header>
+    <h1 class="name">Bibiana<br>Lombana Zaldua</h1>
+    <p class="tagline">
+      <span class="es">Marketing · Publicidad · Deporte</span>
+      <span class="en">Marketing · Advertising · Sports</span>
+    </p>
+    <ul class="contact">
+      <li><span class="label">Madrid</span><span class="es">España</span><span class="en">Spain</span></li>
+      <li class="print-only"><span class="label">Tel</span><a href="tel:+34689031188">+34 689 031 188</a></li>
+      <li><span class="label">Email</span><a href="mailto:bibiana.lombana.04@gmail.com">bibiana.lombana.04@gmail.com</a></li>
+      <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/bibiana-lombana-18157b304/" target="_blank" rel="noopener">bibiana-lombana</a></li>
+    </ul>
+  </header>
+
+  <div class="grid">
+
+    <!-- Columna principal -->
+    <div>
+
+      <section>
+        <h2><span class="es">Perfil</span><span class="en">Profile</span></h2>
+        <p class="es">Estudiante de 4.º de Publicidad en la Universidad Europea de Madrid (fin en junio de 2027). En prácticas de marketing digital en la Academia Internacional del AD Alcorcón, donde gestiono las redes sociales y hago fotografía y vídeo de partidos y entrenamientos. Busco mi primer puesto en marketing, con interés en el marketing deportivo y la estrategia.</p>
+        <p class="en">Final-year Advertising student at Universidad Europea de Madrid (graduating June 2027). Currently a digital marketing intern at AD Alcorcón's International Academy, where I manage social media and shoot photo and video at matches and training sessions. Looking for my first marketing role, with an interest in sports marketing and strategy.</p>
+      </section>
+
+      <section>
+        <h2><span class="es">Experiencia</span><span class="en">Experience</span></h2>
+        <article class="entry">
+          <h3>Advertising &amp; Digital Marketing Intern</h3>
+          <p class="meta">
+            <span class="es">Academia Internacional AD Alcorcón · Madrid · oct. 2026 – actualidad</span>
+            <span class="en">AD Alcorcón International Academy · Madrid · Oct 2026 – present</span>
+          </p>
+          <ul class="bullets es">
+            <li>Gestión de las redes sociales de la academia (<a class="handle" href="https://www.instagram.com/adalcorconacademy/" target="_blank" rel="noopener">@adalcorconacademy</a>).</li>
+            <li>Fotografía y vídeo de partidos y entrenamientos para las redes de la academia, incluida la edición.</li>
+            <li>Diseño de piezas gráficas en Canva (calendarios de partidos, alineaciones) siguiendo el manual de marca.</li>
+            <li>Elaboración de la propuesta inicial de plan de comunicación y marketing (nov. 2026 – abr. 2027) para la dirección de la academia, orientada a la captación de jugadores de 17 a 23 años.</li>
+          </ul>
+          <ul class="bullets en">
+            <li>Social media management for the academy (<a class="handle" href="https://www.instagram.com/adalcorconacademy/" target="_blank" rel="noopener">@adalcorconacademy</a>).</li>
+            <li>Photo and video coverage of matches and training sessions for the academy's social channels, including editing.</li>
+            <li>Graphic design in Canva (match calendars, line-ups) following the brand guidelines.</li>
+            <li>Initial proposal for a communication and marketing plan (Nov 2026 – Apr 2027) for the academy's management, focused on recruiting players aged 17 to 23.</li>
+          </ul>
+        </article>
+      </section>
+
+
+    </div>
+
+    <!-- Columna lateral -->
+    <aside>
+
+      <section>
+        <h2><span class="es">Educación</span><span class="en">Education</span></h2>
+        <article class="entry">
+          <h3><span class="es">Grado en Publicidad</span><span class="en">Bachelor's Degree in Advertising</span></h3>
+          <p class="meta">Universidad Europea de Madrid</p>
+          <p class="meta"><span class="es">2023 – jun. 2027</span><span class="en">2023 – Jun 2027</span></p>
+        </article>
+      </section>
+
+      <section>
+        <h2><span class="es">Idiomas</span><span class="en">Languages</span></h2>
+        <dl>
+          <div class="kv">
+            <dt><span class="es">Español</span><span class="en">Spanish</span></dt>
+            <dd><span class="es">Lengua materna</span><span class="en">Native</span></dd>
+          </div>
+          <div class="kv">
+            <dt><span class="es">Inglés</span><span class="en">English</span></dt>
+            <dd>B2 (TOEFL)</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section>
+        <h2><span class="es">Aptitudes</span><span class="en">Skills</span></h2>
+        <dl>
+          <div class="kv">
+            <dt><span class="es">Estrategia</span><span class="en">Strategy</span></dt>
+            <dd class="es">Comunicación estratégica y planificación · Investigación de tendencias · Storytelling</dd>
+            <dd class="en">Strategic communication and planning · Trend research · Storytelling</dd>
+          </div>
+          <div class="kv">
+            <dt><span class="es">Contenido y deporte</span><span class="en">Content and sports</span></dt>
+            <dd class="es">Gestión de redes sociales · Fotografía deportiva · Grabación y edición de vídeo · Piezas de matchday (calendarios, alineaciones)</dd>
+            <dd class="en">Social media management · Sports photography · Video shooting and editing · Matchday graphics (fixtures, line-ups)</dd>
+          </div>
+          <div class="kv">
+            <dt><span class="es">Herramientas</span><span class="en">Tools</span></dt>
+            <dd class="tags">
+              <span>Adobe Illustrator</span>
+              <span>Adobe Photoshop</span>
+              <span>Adobe Premiere Pro</span>
+              <span>CapCut</span>
+              <span>Canva</span>
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+    </aside>
+  </div>
+
+  <section class="portfolio">
+    <h2><span class="es">Proyectos</span><span class="en">Projects</span></h2>
+    <p class="note">
+      <span class="es">Los proyectos con cliente real se hicieron en la Universidad Europea de Madrid, en colaboración con cada marca.</span>
+      <span class="en">Client projects were carried out at Universidad Europea de Madrid, in collaboration with each brand.</span>
+    </p>
+    <div class="cards">
+      <article class="card">
+        <div class="card-top"><span class="num">01</span><p class="tag"><span class="es">Prácticas</span><span class="en">Internship</span></p></div>
+        <h3>ADA Football Academy</h3>
+        <p class="es">Propuesta de plan de comunicación y marketing, highlights de noviembre y piezas de partido. <a class="pdf" href="trabajos/ada.pdf" target="_blank" rel="noopener">Ver PDF</a></p>
+        <p class="en">Communication and marketing plan proposal, November highlights and matchday graphics. <a class="pdf" href="trabajos/ada.pdf" target="_blank" rel="noopener">View PDF</a></p>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">02</span><p class="tag"><span class="es">Marca propia</span><span class="en">Own brand</span></p></div>
+        <h3>Nutreats</h3>
+        <p class="es">Manual de identidad: concepto, isologo, color, tipografía y aplicaciones. <a class="pdf" href="trabajos/nutreats.pdf" target="_blank" rel="noopener">Ver PDF</a></p>
+        <p class="en">Brand identity guidelines: concept, logo, colour, typography and applications. <a class="pdf" href="trabajos/nutreats.pdf" target="_blank" rel="noopener">View PDF</a></p>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">03</span><p class="tag"><span class="es">Cliente real · en pareja</span><span class="en">Real client · pair</span></p></div>
+        <h3>Irene Rodríguez</h3>
+        <p class="es">Dos propuestas de identidad visual para un vino, con merchandising. <a class="pdf" href="trabajos/irene-rodriguez.pdf" target="_blank" rel="noopener">Ver PDF</a></p>
+        <p class="en">Two visual identity proposals for a wine, with merchandising. <a class="pdf" href="trabajos/irene-rodriguez.pdf" target="_blank" rel="noopener">View PDF</a></p>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">04</span><p class="tag"><span class="es">Cliente real · equipo de 3</span><span class="en">Real client · team of 3</span></p></div>
+        <h3>CERES</h3>
+        <p class="es">Propuesta de comunicación para un centro de medicina holística. Mi rol: agente de medios. <a class="pdf" href="trabajos/ceres.pdf" target="_blank" rel="noopener">Ver PDF</a></p>
+        <p class="en">Communication proposal for a holistic medicine centre. My role: media agent. <a class="pdf" href="trabajos/ceres.pdf" target="_blank" rel="noopener">View PDF</a></p>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">05</span><p class="tag"><span class="es">Cliente real · equipo de 5</span><span class="en">Real client · team of 5</span></p></div>
+        <h3>GOD Café</h3>
+        <p class="es">Plan de marketing (TikTok, web y club de fidelización), desarrollado con otra compañera del equipo. <a class="pdf" href="trabajos/god-cafe.pdf" target="_blank" rel="noopener">Ver PDF</a></p>
+        <p class="en">Marketing plan (TikTok, website and loyalty club), developed with one teammate. <a class="pdf" href="trabajos/god-cafe.pdf" target="_blank" rel="noopener">View PDF</a></p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<button type="button" class="print-btn" onclick="window.print()">
+  <span class="es">Descargar PDF</span><span class="en">Download PDF</span>
+</button>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll('[data-set-lang]');
+
+    function setLang(lang) {
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang);
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang));
+      });
+      try {
+        var url = new URL(window.location.href);
+        url.searchParams.set('lang', lang);
+        history.replaceState(null, '', url);
+      } catch (e) {}
+    }
+
+    var initial = 'es';
+    try {
+      var p = new URLSearchParams(window.location.search).get('lang');
+      if (p === 'en' || p === 'es') initial = p;
+    } catch (e) {}
+    setLang(initial);
+
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang')); });
+    });
+  })();
+</script>
+</body>
+</html>
